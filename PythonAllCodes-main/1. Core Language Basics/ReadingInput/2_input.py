@@ -10,7 +10,7 @@ print("Second value is:", second)
 result = first + second
 print("Result is:", result)
 
-str = madam1 
+str = "madam"
 print(str[::-1])
 print(str == str[::-1])
 
